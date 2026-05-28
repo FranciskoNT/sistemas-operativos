@@ -1,1 +1,1 @@
-"Espero no tener problemas con el git otra vez" 
+"Espero no tener problemas con el  git otra vez" 
